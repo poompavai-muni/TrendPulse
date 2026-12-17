@@ -330,7 +330,7 @@ The repository contains the project notebooks, datasets, and visualization outpu
 ```text
 TrendPulse/
 │
-├── data/
+├── Data/
 │   │
 │   ├── September/
 │   │   ├── trends_20260926.json
@@ -342,7 +342,10 @@ TrendPulse/
 │       └── trends_clean_20261217.csv
 │
 ├── Outputs/
-│   └── Previous September chart images
+│      ├── chart1_top_stories.png
+│      ├── chart2_categories.png
+│      ├── chart3_scatter.png
+│      └── dashboard.png
 │
 ├── outputs/
 │   ├── average_category_performance.png
@@ -358,9 +361,9 @@ TrendPulse/
 │   └── trendpulse_final_insights_dashboard.png
 │ 
 ├── Description
+├── README.md
 ├── TrendPulse.ipynb
-├── Trendpulse_December.ipynb
-└── README.md
+└── Trendpulse_December.ipynb
 ```
 
 *Note: The directory and notebook names above describe the intended organization. Adjust them to match the exact filenames in the repository.*
