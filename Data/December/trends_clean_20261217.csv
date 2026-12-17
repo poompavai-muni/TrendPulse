@@ -1,0 +1,98 @@
+post_id,title,category,score,num_comments,author,collected_at,engagement
+50917761,"10 years after ""stop training radiologists"", AI fails 81-93% of full CT reports",Technology,209,121,mbekhit,2026-12-16 12:32:16.794323,330
+50917360,"Volumetric clouds in WebGL 2, rendered in real time in the browser",Technology,101,13,Ericuka,2026-12-16 12:32:17.280095,114
+50917420,Pwned Rewind: Your Data Breach History in Review,Technology,24,5,meysamazad,2026-12-16 12:32:18.804464,29
+50914441,AI attack tools are making margin calls on tech debt,Technology,272,191,notfried,2026-12-16 12:32:19.317619,463
+50913660,Way faster lossless compression with LLMs,Technology,150,75,fzliu,2026-12-16 12:32:27.179535,225
+50868316,A one-instruction set computer (OISC),Technology,36,2,andrewstuart,2026-12-16 12:32:28.185578,38
+50905666,Go Contributions in the LLM Era,Technology,456,164,technics256,2026-12-16 12:32:29.626403,620
+50911359,AI was cheap until we couldn't work without it,Technology,290,324,syntheticheart,2026-12-16 12:32:30.111942,614
+50916885,New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index,Technology,56,22,chvid,2026-12-16 12:32:30.630485,78
+50914919,Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server,Technology,26,8,yazinsai,2026-12-16 12:32:31.141690,34
+50906767,The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB,Technology,231,120,jo3_l,2026-12-16 12:32:32.213662,351
+50908326,Ask HN: Are you using your co-workers vibecoded tools?,Technology,371,295,ex-aws-dude,2026-12-16 12:32:33.220554,666
+50913292,Can AI models think creatively? Scientists fed them fake universes to find out,Technology,78,89,jonbaer,2026-12-16 12:32:35.115217,167
+50917281,"Windows 11 dropping Legacy BIOS boot code, ending unsupported PC bypasses",Technology,15,7,IrsyadAminuddin,2026-12-16 12:32:36.075412,22
+50906026,"Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",Technology,180,52,cleett,2026-12-16 12:32:38.019901,232
+50918411,Dario Amodei Downplays Misalignment and Existential AI Risks,Technology,4,0,7777777phil,2026-12-16 12:32:39.501826,4
+50870037,"Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",Technology,181,85,1659447091,2026-12-16 12:32:40.950167,266
+50865383,The Five Boxing Wizards Jump Quickly (open source AI writing detection),Technology,73,54,tokepi,2026-12-16 12:32:45.951874,127
+50905922,Browser in the Agent API,Technology,91,58,gmays,2026-12-16 12:32:47.383522,149
+50906326,HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering,Technology,56,3,donk8r,2026-12-16 12:32:49.051155,59
+50906472,Technofeudalism,Technology,65,17,aghuang,2026-12-16 12:32:50.950426,82
+50907117,Kyber – An OSS in-database reactivity engine for live queries in Postgres,Technology,61,18,colinmcd,2026-12-16 12:32:52.429107,79
+50890140,GPUI Kit 1.0,Technology,251,68,twoquestions,2026-12-16 12:32:53.907187,319
+50891904,LLM Memory Calculator,Technology,159,30,sonabinu,2026-12-16 12:32:54.898654,189
+50916558,YouTube forced to pay back Premium users after raising prices without permission,Technology,13,2,redbell,2026-12-16 12:32:56.436007,15
+50912948,"Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",Worldnews,774,209,zdw,2026-12-16 12:32:58.922967,983
+50916849,"North Korea behind 83% of global crypto theft in 2026, report says",Worldnews,107,59,nephihaha,2026-12-16 12:33:02.429996,166
+50918356,Ubiquiti Introduces UniFi Remote and Hardware KVM,Worldnews,6,2,reimertz,2026-12-16 12:33:03.396163,8
+50918352,Howard Lutnick hints at Anthropic behind Jensen Huang media attack,Worldnews,4,6,aurareturn,2026-12-16 12:33:10.311013,10
+50872035,"Owl attacks persist outside Boston, despite capture of top suspect",Worldnews,190,130,bookofjoe,2026-12-16 12:33:12.738332,320
+50889591,The tech industry is discarding fifty years of software engineering wisdom,Worldnews,200,174,slissner,2026-12-16 12:33:32.263100,374
+50916730,I've spent 35 years in software dreaming of this graph,Worldnews,3,4,CrimsonRain,2026-12-16 12:33:51.299340,7
+50893491,US cybersecurity firm Kryptos Logic provided code which powered Predator spyware,Worldnews,298,30,bhrlady,2026-12-16 12:33:51.764711,328
+50882876,I’m leaving Canonical and planning to support open source software in Namibia,Worldnews,622,169,lumpa,2026-12-16 12:33:54.137881,791
+50903238,Ask HN: How to interview a new Software Developer candidate in the AI age?,Worldnews,43,33,yonisto,2026-12-16 12:34:13.061173,76
+50872883,Extracting Smart Home Device Firmware with Electromagnetic Fault Injection,Worldnews,211,27,flotwig,2026-12-16 12:34:17.898974,238
+50907830,Disrupting Claude's use in a deceptive recruitment operation for Russia's war,Worldnews,45,8,acossta,2026-12-16 12:34:23.337899,53
+50915803,"For the First Time, Physicists Have Observed Light Reflecting Backward in Time",Worldnews,7,3,jaboutboul,2026-12-16 12:34:24.363449,10
+50915782,San Francisco software engineer deceives teacher in needless 'experiment',Worldnews,5,1,01-_-,2026-12-16 12:34:25.857876,6
+50913386,AI-assisted attacker stole vCenter's SSO signing key in 69 seconds,Worldnews,9,0,wondersky,2026-12-16 12:34:55.600332,9
+50874099,Tracing PostgreSQL Production Builds with eBPF and Dwarf,Worldnews,65,0,f00dball,2026-12-16 12:35:10.495756,65
+50880412,Global Azure Outage,Worldnews,270,64,bumblehean,2026-12-16 12:35:22.091889,334
+50892103,Cube-Root Attacks,Worldnews,34,0,Deeg9rie9usi,2026-12-16 12:35:29.526699,34
+50913909,"Wikimedia says its hardware costs have tripled, AI bot traffic isn't helping",Worldnews,10,5,emmareinhardt,2026-12-16 12:35:30.021341,15
+50850084,"Compromising Global Passport, Visa and Immigration Systems",Worldnews,520,172,matteason,2026-12-16 12:35:40.859901,692
+50909279,"Hardware demand triples costs, while scraping strains servers for Wikipedia",Worldnews,8,2,aghuang,2026-12-16 12:36:13.301175,10
+50859956,Ask HN: Why doesn't Anthropic ship a software factory?,Worldnews,110,142,memjay,2026-12-16 12:36:15.368472,252
+50846306,Breaking HDCP 2.x – Part 1: Keys in the Firmware,Worldnews,387,133,piotrgrabowski,2026-12-16 12:36:20.746736,520
+50860362,PostHog got attacked and what we're doing about it,Worldnews,187,112,amacneil,2026-12-16 12:36:22.682059,299
+50910429,Defenders Are Loud and Attackers Are Quiet,Worldnews,3,0,fathermarz,2026-12-16 12:36:26.051389,3
+50911427,"Sports betting reportedly linked to increases in US bankruptcy, suicide",Sports,53,13,nephihaha,2026-12-16 12:37:06.465247,66
+50854572,Show HN: A logic puzzle game where you guide lasers with mirrors and portals,Sports,185,113,tommygamedev,2026-12-16 12:37:42.576115,298
+50867196,TableTop-Beamer: Atmospheric projection mapping for tabletop board games,Sports,416,86,coconutrandom,2026-12-16 12:38:19.203323,502
+50838363,Show HN: I built a retro game console for my kids,Sports,410,112,simedw,2026-12-16 12:38:37.743737,522
+50898243,Massachusetts court blocks Kalshi from offering sports betting in the state,Sports,37,4,ortusdux,2026-12-16 12:39:18.357175,41
+50837498,Programming Vehicles in Games,Sports,211,55,sph,2026-12-16 12:39:18.835157,266
+50875692,"Spain's ISPs block IP addresses a football league picks, every match day",Sports,42,5,nirvanis,2026-12-16 12:39:27.774815,47
+50898976,"Show HN: Inflation Town – how money,supply and policy drive inflation",Sports,10,0,pankajti,2026-12-16 12:39:46.445112,10
+50890361,Physical simulation of vinyl record player,Sports,4,0,smusamashah,2026-12-16 12:39:53.401005,4
+50872367,Where does P-256 live in a passport?,Sports,76,31,CircuitSeuss,2026-12-16 12:39:56.366766,107
+50839235,Show HN: Danish public transport isochrones computed in the browser,Sports,65,9,aubryio,2026-12-16 12:39:59.401406,74
+50896679,High court upholds order barring Kalshi sports event contracts,Sports,16,0,durron,2026-12-16 12:40:07.739791,16
+50906571,Researcher releases iOS zero-day after no response from Apple,Science,2288,1145,edent,2026-12-16 12:40:20.017079,3433
+50866753,"""Christmascene"": A Christmas tree illuminated by quantum physics",Science,72,8,andsoitis,2026-12-16 12:40:46.678588,80
+50892557,"NIH director says ""Havana syndrome"" research was manipulated, unethical",Science,264,236,rbanffy,2026-12-16 12:41:06.904628,500
+50913504,"SpaceX wins vote for controversial $50B, 6GW Colossus 3 AZ datacenter",Science,20,15,gmays,2026-12-16 12:41:15.381603,35
+50852427,A Statement from Cryptography Researchers,Science,580,171,johnwards,2026-12-16 12:41:23.520007,751
+50863065,Search smuggling: AI rigs its research to prove its point,Science,789,220,LatentFox,2026-12-16 12:41:48.162604,1009
+50909419,Research – it appears that long prompts bypass most LLM chatbot guardrails,Science,5,1,MorL,2026-12-16 12:41:56.697871,6
+50856305,Secret Squares: Why Do Quadratic Forms Rule Physics?,Science,123,61,ibobev,2026-12-16 12:42:38.729959,184
+50856761,"MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",Science,646,452,g-b-r,2026-12-16 12:42:53.135898,1098
+50884005,Show HN: SuggestAPI – The discovery layer for modern commerce,Science,8,1,cbo5,2026-12-16 12:43:54.779773,9
+50914988,Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound,Entertainment,76,15,1sairajbalaji,2026-12-16 12:44:11.849634,91
+50905886,Show HN: Dedalus Machines – Putting the E back in EC2,Entertainment,125,58,windsor,2026-12-16 12:44:13.826881,183
+50908817,Lyria 4: Evolving music generation into co-production,Entertainment,120,112,aanet,2026-12-16 12:44:14.801507,232
+50893397,Show HN: Grad – open-source post-training stack for developers,Entertainment,224,28,james_impliu,2026-12-16 12:44:32.384997,252
+50888309,"Show HN: Polyhedron nets, rearrange and fold in SVG+JS",Entertainment,61,9,erdosjr,2026-12-16 12:44:33.668528,70
+50903429,The Xserve Raid Battery Module Has an iBook G3 Battery Inside,Entertainment,98,27,exploraz,2026-12-16 12:44:34.153051,125
+50867706,Show HN: QR Torture Lab – 112 simulated QR code stress tests,Entertainment,53,11,Ingineer008,2026-12-16 12:44:36.108788,64
+50896804,MacBooks can feel what you type: read keystrokes from the built-in motion sensor,Entertainment,463,160,daRealDodo,2026-12-16 12:44:38.039658,623
+50905062,Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive,Entertainment,30,6,lymvistan,2026-12-16 12:44:41.958002,36
+50910147,Show HN: Ocelot – Compiled programming language for modelling programs with FSP,Entertainment,13,0,tiggerlicious,2026-12-16 12:44:51.844923,13
+50907698,Show HN: A score-synced annotated listening guide for classical music,Entertainment,7,0,tamersalama,2026-12-16 12:45:10.350532,7
+50907145,"Show HN: Deterministic SPF 10-Lookup, DMARC, DKIM and MTA-STS Auditor (Edge)",Entertainment,8,0,Jabuzzle,2026-12-16 12:45:15.270405,8
+50891170,"Show HN: Pomar – Small, fast compiling, system programming language",Entertainment,64,77,bbodi,2026-12-16 12:45:27.141028,141
+50865101,Show HN: No Slop UI,Entertainment,219,144,LeoStehlik,2026-12-16 12:45:35.015945,363
+50869744,"Show HN: Luciferin, high-performance ambient lighting for PCs, TVs and consoles",Entertainment,30,3,sblantipodi,2026-12-16 12:45:35.534113,33
+50890206,Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg,Entertainment,55,1,gnawbit,2026-12-16 12:45:36.540321,56
+50873458,Oxford Handbooks,Entertainment,96,61,vismit2000,2026-12-16 12:45:38.465100,157
+50865757,Ask HN: What are your favorite niche books?,Entertainment,496,553,Rocka24,2026-12-16 12:45:38.951569,1049
+50868134,Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus,Entertainment,137,53,tuct,2026-12-16 12:45:41.896919,190
+50872748,A guide through civil court for people who show up alone,Entertainment,210,74,mooreds,2026-12-16 12:45:49.802697,284
+50851402,Ancient DNA shows no sign of modern dog breeds until the Middle Ages,Entertainment,230,174,vintagedave,2026-12-16 12:45:58.013911,404
+50863119,Show HN: Turning an old iPad into an always-on wall dashboard,Entertainment,117,60,hzqtc,2026-12-16 12:46:04.492257,177
+50855390,Claude suspected I was removing DRM from Kindle books I own and shut itself down,Entertainment,532,365,tosh,2026-12-16 12:46:05.539277,897
+50905194,Show HN: Gitunia – a keyboard-first terminal Git client with a real commit graph,Entertainment,4,2,Aleksanderis,2026-12-16 12:46:07.477216,6
+50885345,Show HN: Just Dashboard – a self-hosted control panel for a single Linux server,Entertainment,41,13,Wayy10,2026-12-16 12:46:11.917117,54
